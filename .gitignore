@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual envs
+.venv/
+venv/
+
+# Environment / secrets
+.env
+*.env
+secrets.env
+.secrets_env
+
+# IDE stuff
+.vscode/
+.idea/
+
+# Data
+data/secom.csv
+data/*.csv
+
