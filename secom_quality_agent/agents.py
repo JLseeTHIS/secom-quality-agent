@@ -274,15 +274,15 @@ quality_pipeline = SequentialAgent(
     ],
 )
 
-# Optional monitoring loop
 monitoring_loop = LoopAgent(
     name="secom_monitoring_loop",
     sub_agents=[quality_pipeline],
     max_iterations=1,
 )
 
-# Export a root agent (entry point)
 root_agent = quality_pipeline
+root_agent.name = "secom_quality_agent_app"
+
 
 
 @dataclass

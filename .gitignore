@@ -25,3 +25,4 @@ secrets.env
 data/secom.csv
 data/*.csv
 
+.DS_Store
